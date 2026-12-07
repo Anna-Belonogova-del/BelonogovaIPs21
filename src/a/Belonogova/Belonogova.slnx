@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../libCompEmp.Tests/libCompEmp.Tests.csproj" />
+  <Project Path="../libCompEmp/libCompEmp.csproj" />
+  <Project Path="Belonogova.csproj" />
+</Solution>
